@@ -10,7 +10,7 @@
 
 ```bash
 # 克隆仓库
-git clone git@github.com:yudeshu008/repo.git
+git clone https://github.com/yudeshu2-jpg/repo.git
 
 # 进入目录
 cd repo
